@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+    font-family: 'Roboto Mono', monospace; /* A monospaced font for the CCTV look */
+}
+
+.cctv-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Push overlay to bottom */
+    color: #fff;
+}
+
+.video-feed {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black; /* Solid black background */
+    z-index: 1;
+}
+
+.video-feed video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cover the entire container */
+    filter: grayscale(100%); /* Apply grayscale filter to the video stream */
+}
+
+.overlay-bottom {
+    position: relative; /* Changed to relative so it respects flex-direction: column */
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2em;
+    z-index: 2; /* Ensure it's above the video feed */
+}
+
+.cam-label {
+    color: #fff;
+}
+
+.recording-status {
+    color: #0f0; /* Green color for recording status */
+    font-weight: bold;
+}
+
+.recording-status.blinking {
+    animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+    50% {
+        opacity: 0;
+    }
+}
+
+.datetime {
+    color: #fff;
+    margin-right: 30px; /* Adjusted to move it further left */
+}

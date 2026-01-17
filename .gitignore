@@ -1,0 +1,10 @@
+node_modules/
+.svelte-kit/
+build/
+dist/
+android/.gradle/
+android/build/
+*.log
+.env
+.env.*
+.DS_Store
