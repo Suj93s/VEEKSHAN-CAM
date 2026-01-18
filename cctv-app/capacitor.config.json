@@ -1,0 +1,8 @@
+{
+  "appId": "com.laddu.veekshancam",
+  "appName": "VeekshanCam",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true
+  }
+}
