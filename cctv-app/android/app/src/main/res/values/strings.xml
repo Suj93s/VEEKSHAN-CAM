@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">VeekshanCam</string>
-    <string name="title_activity_main">VeekshanCam</string>
-    <string name="package_name">com.laddu.veekshancam</string>
-    <string name="custom_url_scheme">com.laddu.veekshancam</string>
-</resources>
